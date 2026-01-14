@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Turnos Médicos</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Sistema de Turnos Médicos</h1>
+        <p class="descripcion">
+            Gestiona los turnos de tu consultorio de forma simple. Registra pacientes, 
+            asigna prioridades y atiende en orden. Los turnos urgentes se procesan primero.
+        </p>
+
+        <div id="mensaje" class="mensaje"></div>
+
+        <div class="seccion">
+            <h2>Registrar Nuevo Turno</h2>
+            <div class="formulario">
+                <div class="form-group">
+                    <label for="nombre">Nombre del Paciente</label>
+                    <input type="text" id="nombre" placeholder="Ingrese nombre completo">
+                </div>
+                
+                <div class="form-group">
+                    <label for="edad">Edad</label>
+                    <input type="number" id="edad" min="1" max="120" placeholder="Ingrese edad">
+                </div>
+                
+                <div class="form-group">
+                    <label for="sintomas">Síntomas</label>
+                    <input type="text" id="sintomas" placeholder="Describa los síntomas">
+                </div>
+                
+                <div class="form-group">
+                    <label for="prioridad">Prioridad</label>
+                    <select id="prioridad">
+                        <option value="Normal">Normal</option>
+                        <option value="Urgente">Urgente</option>
+                    </select>
+                </div>
+                
+                <button id="btnRegistrar">Registrar Turno</button>
+            </div>
+        </div>
+
+        <div class="seccion">
+            <h2>Turnos Pendientes</h2>
+            <button id="btnAtender" class="btn-atender">Atender Próximo Turno</button>
+            <button id="btnLimpiar" class="btn-limpiar">Limpiar Turnos Atendidos</button>
+            <div id="listaTurnos"></div>
+        </div>
+    </div>
+
+    <script src="simulador.js"></script>
+</body>
+</html>
